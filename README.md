@@ -1,7 +1,5 @@
 # Lexigraph
 
-**Live demo / 線上示範：** [https://read.zhenxinghong.com](https://read.zhenxinghong.com)
-
 Lexigraph is a static academic PDF reader. It keeps the original page layout, tracks English vocabulary as 認識 or 學習中 (plus a separate ignore flag), and explains words in context with a local dictionary or your own AI key.
 
 It is built for a Mandarin-speaking reader working through English papers: click a word on the PDF, see a Chinese gloss and CEFR / Academic Word List tags when the bundled data has them, and keep the known-state of inflected forms together (`study` / `studies` / `studied`).
@@ -94,7 +92,7 @@ Windows 的雙擊啟動器寫在 [LAUNCH.md](LAUNCH.md)。
 
 `npm run build` writes `dist/`. Upload that directory to any static host. The asset URLs are relative (`base: "./"`), so the site can live at a domain root or in a subfolder.
 
-The live demo is [read.zhenxinghong.com](https://read.zhenxinghong.com), hosted as static files on Cloudflare. Publish `dist/` as a static asset; do not add a Worker unless you later want one. No secrets belong in the repository or in the deployed files.
+Publish `dist/` as a static asset on any static host, for example Cloudflare at `https://your-domain.example`. Do not add a Worker unless you later want one. No secrets belong in the repository or in the deployed files.
 
 After the first online visit the service worker caches the shell. The dictionary (`dict/ecdict-core.json.gz`, about 13 MB) downloads once the browser is idle and is then available offline. Cloudflare’s static asset limit is above that file size; if a host rejects it, put the gzip on object storage and point the app at it.
 
@@ -111,7 +109,7 @@ That file embeds the dictionary and the pdf.js worker so it can open under `file
 
 `npm run build` 會寫出 `dist/`。把這個目錄上傳到任何靜態網站主機即可。資源網址是相對路徑（`base: "./"`），所以網站可以放在網域根目錄，也可以放在子資料夾。
 
-線上示範是 [read.zhenxinghong.com](https://read.zhenxinghong.com)，以靜態檔案放在 Cloudflare。把 `dist/` 當成靜態資源發布；除非你之後真的需要，否則不要加 Worker。儲存庫與部署出去的檔案裡都不應放密鑰。
+把 `dist/` 當成靜態資源發布，例如放到 Cloudflare（`https://your-domain.example`）；除非你之後真的需要，否則不要加 Worker。儲存庫與部署出去的檔案裡都不應放密鑰。
 
 第一次在線上開啟之後，Service Worker 會快取應用程式外殼。詞典（`dict/ecdict-core.json.gz`，大約 13 MB）會在瀏覽器閒置時下載一次，之後就可以離線使用。Cloudflare 的靜態資源大小上限高於這個檔案；如果某個主機拒絕它，把 gzip 放到物件儲存，再讓應用程式指向那個位址。
 
