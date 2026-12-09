@@ -1,12 +1,12 @@
 # Lexigraph
 
-Lexigraph is a static academic PDF reader. It keeps the original page layout, tracks English vocabulary as 認識 or 學習中 (plus a separate ignore flag), and explains words in context with a local dictionary or your own AI key.
+Lexigraph is a static PDF reader for English documents that keep their original layout, from academic papers to work documents such as land certificates and official letters. It tracks English vocabulary as 認識 or 學習中 (plus a separate ignore flag), and explains words in context with a local dictionary or your own AI key.
 
-It is built for a Mandarin-speaking reader working through English papers: click a word on the PDF, see a Chinese gloss and CEFR / Academic Word List tags when the bundled data has them, and keep the known-state of inflected forms together (`study` / `studies` / `studied`).
+It is built for a Mandarin-speaking reader working through English PDF documents: click a word on the PDF, see a Chinese gloss and CEFR / Academic Word List tags when the bundled data has them, and keep the known-state of inflected forms together (`study` / `studies` / `studied`).
 
-Lexigraph 是一套靜態的學術 PDF 閱讀器。它保留原本的頁面排版，以「認識」或「學習中」追蹤英文詞彙（另外還有獨立的忽略標記），並用本機詞典或你自己的 AI 金鑰，依上下文解釋單字。
+Lexigraph 是一套靜態的 PDF 閱讀器，適用於保留原有版面的英文 PDF 文件，從學術論文到工作上的土地證、函件等文件皆可使用。它以「認識」或「學習中」追蹤英文詞彙（另外還有獨立的忽略標記），並用本機詞典或你自己的 AI 金鑰，依上下文解釋單字。
 
-它是為閱讀英文論文的華語使用者而做的：在 PDF 上點一個單字，就能看到中文釋義；如果內建資料有對應項目，也會看到 CEFR 與學術詞彙表（Academic Word List）標記。屈折變化的詞形共用同一個熟悉度（`study` / `studies` / `studied`）。
+它是為閱讀英文 PDF 文件的華語使用者而做的：在 PDF 上點一個單字，就能看到中文釋義；如果內建資料有對應項目，也會看到 CEFR 與學術詞彙表（Academic Word List）標記。屈折變化的詞形共用同一個熟悉度（`study` / `studies` / `studied`）。
 
 ## Features
 
